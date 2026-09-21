@@ -703,20 +703,29 @@
                                 }
                             },
                             "subclassof_range": {
-                                "$comment": "ToDo",
-                                "description": "Allows selecting classes rather than instances",
-                                "description*": {
-                                    "de": "Ermöglicht die Auswahl von Klassen anstelle von Instanzen"
+                                "title": "Subclass value range",
+                                "title*": {
+                                    "de": "Wertebereich für Unterklassen"
                                 },
-                                "options": {
-                                    "hidden": true
-                                }
+                                "description": "Offer the subclasses of this class instead of instances.",
+                                "description*": {
+                                    "de": "Bietet die Unterklassen dieser Klasse an statt Instanzen."
+                                },
+                                "type": "string",
+                                "format": "autocomplete",
+                                "range": "Category:Category"
                             },
                             "query": {
+                                "title": "Custom autocomplete query",
+                                "title*": {
+                                    "de": "Eigene Abfrage für die Auto-Vervollständigung"
+                                },
+                                "description": "Semantic MediaWiki query that replaces the generated one. Use only when range and subclass value range cannot express the constraint.",
+                                "description*": {
+                                    "de": "Semantic-MediaWiki-Abfrage, die die erzeugte Abfrage ersetzt. Nur verwenden, wenn Wertebereich und Unterklassen-Wertebereich nicht ausreichen."
+                                },
                                 "$comment": "This will allow complex expressions like '(A & B) | C' in the future",
-                                "options": {
-                                    "hidden": true
-                                }
+                                "type": "string"
                             }
                         }
                     },
@@ -782,6 +791,159 @@
                                 "options": {
                                     "autocomplete": {
                                         "query": "[[-HasUnit.-HasQuantity::{{$(characteristic_w)}}]][[HasSymbol::like:*{{_user_input}}*]]OR[[-HasUnit.-HasQuantity.-SubClassOf::{{$(characteristic_w)}}]][[HasSymbol::like:*{{_user_input}}*]]OR[[-HasUnit.-HasQuantity.-SubClassOf.-SubClassOf::{{$(characteristic_w)}}]][[HasSymbol::like:*{{_user_input}}*]]OR[[-HasUnit.-HasQuantity.-SubClassOf.-SubClassOf.-SubClassOf::{{$(characteristic_w)}}]][[HasSymbol::like:*{{_user_input}}*]]|?HasSymbol=label"
+                                    }
+                                }
+                            }
+                        }
+                    },
+                    {
+                        "title": "TypedInstanceProperty",
+                        "title*": {
+                            "en": "Typed instance property",
+                            "de": "Typisiertes Instanz-Attribut"
+                        },
+                        "description": "Attribute where the user first picks a subclass and then an instance of that subclass. Generates the type picker, the instance picker, the narrowing query and the JSON-LD context.",
+                        "description*": {
+                            "de": "Attribut, bei dem zuerst eine Unterklasse und dann eine Instanz dieser Unterklasse gewählt wird. Erzeugt Typ-Auswahl, Instanz-Auswahl, einschränkende Abfrage und JSON-LD-Kontext."
+                        },
+                        "required": [
+                            "type",
+                            "base_class",
+                            "instance_property"
+                        ],
+                        "defaultProperties": [
+                            "base_class",
+                            "instance_property",
+                            "default_type"
+                        ],
+                        "properties": {
+                            "type": {
+                                "type": "string",
+                                "const": "typed_instance",
+                                "default": "typed_instance",
+                                "options": {
+                                    "hidden": "true"
+                                }
+                            },
+                            "base_class": {
+                                "title": "Base class",
+                                "title*": {
+                                    "de": "Basisklasse"
+                                },
+                                "description": "The class whose subclasses the type picker offers.",
+                                "description*": {
+                                    "de": "Die Klasse, deren Unterklassen zur Auswahl stehen."
+                                },
+                                "type": "string",
+                                "format": "autocomplete",
+                                "range": "Category:Category",
+                                "subclassof_range": "Category:Item"
+                            },
+                            "instance_property": {
+                                "title": "Instance property",
+                                "title*": {
+                                    "de": "Instanz-Attribut"
+                                },
+                                "description": "The semantic edge between this entity and the selected instance.",
+                                "description*": {
+                                    "de": "Die semantische Kante zwischen dieser Entität und der gewählten Instanz."
+                                },
+                                "type": "string",
+                                "format": "autocomplete",
+                                "range": "Category:ObjectProperty"
+                            },
+                            "default_type": {
+                                "title": "Default subclass",
+                                "title*": {
+                                    "de": "Vorausgewählte Unterklasse"
+                                },
+                                "description": "Optional. Preselects a subclass and narrows the instance picker before the user chooses.",
+                                "description*": {
+                                    "de": "Optional. Wählt eine Unterklasse vor und schränkt die Instanz-Auswahl vorab ein."
+                                },
+                                "type": "string",
+                                "format": "autocomplete",
+                                "range": "Category:Category"
+                            },
+                            "subfield_prefix": {
+                                "title": "Subfield name prefix",
+                                "title*": {
+                                    "de": "Präfix der Unterfelder"
+                                },
+                                "description": "Optional. Prefix of the generated subfield names, which are stored in page data. Defaults to the property name. Set it only to keep the names an existing property already uses.",
+                                "description*": {
+                                    "de": "Optional. Präfix der erzeugten Unterfeldnamen, die in den Seitendaten gespeichert werden. Standard ist der Attributname. Nur setzen, um vorhandene Namen zu erhalten."
+                                },
+                                "type": "string",
+                                "pattern": "^[a-z_]+$"
+                            },
+                            "context_label": {
+                                "title": "Include label and description",
+                                "title*": {
+                                    "de": "Bezeichnung und Beschreibung einschließen"
+                                },
+                                "description": "Optional. Adds label and description subfields, for naming the role the referenced instance plays here.",
+                                "description*": {
+                                    "de": "Optional. Fügt Unterfelder für Bezeichnung und Beschreibung hinzu."
+                                },
+                                "type": "boolean",
+                                "format": "checkbox",
+                                "default": false
+                            },
+                            "extra_subfields": {
+                                "title": "Extra subfields",
+                                "title*": {
+                                    "de": "Zusätzliche Unterfelder"
+                                },
+                                "description": "Escape hatch. Additional subfields stored inside each entry, beside the generated ones.",
+                                "description*": {
+                                    "de": "Notausgang. Zusätzliche Unterfelder, die neben den erzeugten in jedem Eintrag gespeichert werden."
+                                },
+                                "type": "array",
+                                "format": "table",
+                                "items": {
+                                    "type": "object",
+                                    "required": [
+                                        "name",
+                                        "type"
+                                    ],
+                                    "properties": {
+                                        "name": {
+                                            "title": "Name",
+                                            "type": "string",
+                                            "pattern": "^[a-z_][a-z0-9_]*$"
+                                        },
+                                        "title": {
+                                            "title": "Label",
+                                            "title*": {
+                                                "de": "Bezeichnung"
+                                            },
+                                            "description": "Optional. Defaults to the name.",
+                                            "type": "string"
+                                        },
+                                        "type": {
+                                            "title": "Type",
+                                            "title*": {
+                                                "de": "Typ"
+                                            },
+                                            "type": "string",
+                                            "enum": [
+                                                "string",
+                                                "number",
+                                                "integer",
+                                                "boolean"
+                                            ],
+                                            "default": "string"
+                                        },
+                                        "array": {
+                                            "title": "Multiple values",
+                                            "title*": {
+                                                "de": "Mehrere Werte"
+                                            },
+                                            "type": "boolean",
+                                            "format": "checkbox",
+                                            "default": false
+                                        }
                                     }
                                 }
                             }

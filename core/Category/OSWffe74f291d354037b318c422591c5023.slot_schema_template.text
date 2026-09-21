@@ -7,7 +7,10 @@
         "/wiki/{{{.}}}?action=raw\u0026slot=jsonschema"
         {{/each}}{{#if subclass_of}},{{else}}{{#if characteristics}},{{/if}}{{/if}}{
         {{#join properties}}
-            {{#if rdf_property}}"{{name}}": "{{rdf_property}}"{{/if}}
+            {{#if base_class}}"{{name}}": {"@id": "Property:HasStatement", "@type": "@id", "@context": {
+                "{{#if subfield_prefix}}{{{subfield_prefix}}}{{else}}{{{name}}}{{/if}}_instance_property": "Property:HasProperty",
+                "{{#if subfield_prefix}}{{{subfield_prefix}}}{{else}}{{{name}}}{{/if}}_instance": "Property:HasObject"
+            }}{{else}}{{#if rdf_property}}"{{name}}": "{{rdf_property}}"{{/if}}{{/if}}
         {{/join}}
         }
     ],
@@ -51,6 +54,56 @@
         }
         {{#each properties}},
         "{{{name}}}": {
+            {{#if base_class}}
+            {{#if array}}"type": "array", "format": "tabs", "items": {
+            {{/if}}"type": "object",
+            "title": "{{{name}}}"
+            {{#if label}}, "title*": {
+            	{{#each label}}
+                "{{{lang}}}": "{{{text}}}"{{#unless @last}},{{/unless}}
+            	{{/each}}
+            }{{/if}}
+            {{#if description}}, "description": "{{{description.[0].text}}}",
+            "description*": {
+            	{{#each description}}
+                "{{{lang}}}": "{{{text}}}"{{#unless @last}},{{/unless}}
+            	{{/each}}
+            }{{/if}},
+            "id": "{{{name}}}",
+            "required": ["uuid", "{{#if subfield_prefix}}{{{subfield_prefix}}}{{else}}{{{name}}}{{/if}}_type", "{{#if subfield_prefix}}{{{subfield_prefix}}}{{else}}{{{name}}}{{/if}}_instance_property", "{{#if subfield_prefix}}{{{subfield_prefix}}}{{else}}{{{name}}}{{/if}}_instance"],
+            "properties": {
+                "uuid": {
+                    "title": "UUID", "type": "string", "format": "uuid",
+                    "dynamic_template": "{{{{raw}}}}{{_uuid_}}{{{{/raw}}}}",
+                    "options": {"hidden": true}
+                },
+                {{#if context_label}}
+                "label": {"title": "Label", "type": "array", "format": "table",
+                    "items": {"$ref": "/wiki/JsonSchema:Label?action=raw"}},
+                "description": {"title": "Description", "type": "array", "format": "table",
+                    "items": {"$ref": "/wiki/JsonSchema:Description?action=raw"}},
+                {{/if}}
+                "{{#if subfield_prefix}}{{{subfield_prefix}}}{{else}}{{{name}}}{{/if}}_type": {
+                    "title": "Type", "type": "string", "format": "autocomplete",
+                    "subclassof_range": "{{{base_class}}}"
+                    {{#if default_type}}, "default": "{{{default_type}}}"{{/if}}
+                },
+                "{{#if subfield_prefix}}{{{subfield_prefix}}}{{else}}{{{name}}}{{/if}}_instance_property": {
+                    "type": "string", "default": "{{{instance_property}}}",
+                    "options": {"hidden": true}
+                },
+                "{{#if subfield_prefix}}{{{subfield_prefix}}}{{else}}{{{name}}}{{/if}}_instance": {
+                    "title": "Instance", "type": "string", "format": "autocomplete",
+                    "range": "{{#if default_type}}{{{default_type}}}{{else}}{{{base_class}}}{{/if}}",
+                    "watch": {"{{{name}}}_type_": "{{{name}}}.{{#if subfield_prefix}}{{{subfield_prefix}}}{{else}}{{{name}}}{{/if}}_type"},
+                    "options": {"autocomplete": {"query": "[[$({{{name}}}_type_)]]|?Display_title_of=label|?HasImage=image|?HasDescription=description"}}
+                }
+                {{#each extra_subfields}},
+                "{{{name}}}": {{#if array}}{"type": "array", "items": {{/if}}{"title": "{{#if title}}{{{title}}}{{else}}{{{name}}}{{/if}}", "type": "{{{type}}}"}{{#if array}}}{{/if}}
+                {{/each}}
+            }
+            {{#if array}} } {{/if}}
+            {{else}}
             {{#if array}}"type": "array", "items": {
             {{/if}}
             "title":  "{{{name}}}"
@@ -79,6 +132,7 @@
             {{#if min_length}}, "minLength": {{min_length}}{{/if}}
             {{#if max_length}}, "maxLength": {{max_length}}{{/if}}
             {{#if array}} } {{/if}}
+            {{/if}}
         }
     	{{/each}}
     }
