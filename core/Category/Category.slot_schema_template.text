@@ -5,11 +5,11 @@
         {{/each}}
     ],
     "allOf": [
-        {
-        	{{#each subclass_of}}
-            "$ref": "/wiki/{{{.}}}?action=raw\u0026slot=jsonschema"{{#unless @last}},{{/unless}}
-            {{/each}}
-        }
+        {{#if subclass_of}}{{#each subclass_of}}
+        {"$ref": "/wiki/{{{.}}}?action=raw\u0026slot=jsonschema"}{{#unless @last}},{{/unless}}
+        {{/each}}{{else}}
+        {}
+        {{/if}}
     ],
     "type": "object",
     "uuid": "{{{uuid}}}",
