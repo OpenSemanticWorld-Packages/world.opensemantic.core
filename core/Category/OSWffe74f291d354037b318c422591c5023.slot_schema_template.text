@@ -70,7 +70,7 @@
             	{{/each}}
             }{{/if}},
             "id": "{{{name}}}",
-            "required": ["uuid", "{{#if subfield_prefix}}{{{subfield_prefix}}}{{else}}{{{name}}}{{/if}}_type", "{{#if subfield_prefix}}{{{subfield_prefix}}}{{else}}{{{name}}}{{/if}}_instance_property", "{{#if subfield_prefix}}{{{subfield_prefix}}}{{else}}{{{name}}}{{/if}}_instance"],
+            "required": ["uuid", "{{#if subfield_prefix}}{{{subfield_prefix}}}{{else}}{{{name}}}{{/if}}_instance_property", "{{#if subfield_prefix}}{{{subfield_prefix}}}{{else}}{{{name}}}{{/if}}_instance"],
             "properties": {
                 "uuid": {
                     "title": "UUID", "type": "string", "format": "uuid",
