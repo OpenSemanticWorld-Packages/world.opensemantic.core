@@ -808,7 +808,6 @@
                         },
                         "required": [
                             "type",
-                            "base_class",
                             "instance_property"
                         ],
                         "defaultProperties": [
@@ -830,7 +829,7 @@
                                 "title*": {
                                     "de": "Basisklasse"
                                 },
-                                "description": "The class whose subclasses the type picker offers.",
+                                "description": "The class whose subclasses the type picker offers. Give either this or \"base class from field\".",
                                 "description*": {
                                     "de": "Die Klasse, deren Unterklassen zur Auswahl stehen."
                                 },
@@ -946,6 +945,44 @@
                                         }
                                     }
                                 }
+                            },
+                            "base_class_from": {
+                                "title": "Base class from field",
+                                "title*": {
+                                    "de": "Basisklasse aus Feld"
+                                },
+                                "description": "Two-level narrowing. Path of the field that holds the base class, in the form <id anchor>.<field name>, for example slot.slot_type_restriction. Use this instead of \"base class\" when the base class is chosen elsewhere in the form rather than fixed here.",
+                                "description*": {
+                                    "de": "Zweistufige Einschränkung. Pfad des Feldes, das die Basisklasse enthält, in der Form <id>.<Feldname>. Statt \"Basisklasse\" verwenden, wenn die Basisklasse an anderer Stelle im Formular gewählt wird."
+                                },
+                                "type": "string",
+                                "pattern": "^[a-z_][a-z0-9_]*\\.[a-z_][a-z0-9_]*$"
+                            },
+                            "instance_range": {
+                                "title": "Instance value range",
+                                "title*": {
+                                    "de": "Wertebereich der Instanz-Auswahl"
+                                },
+                                "description": "Class the instance picker draws from. Defaults to the default subclass, then to the base class. Required with \"base class from field\", because the base class is then only known at runtime.",
+                                "description*": {
+                                    "de": "Klasse, aus der die Instanz-Auswahl schöpft. Standard ist die vorausgewählte Unterklasse, sonst die Basisklasse."
+                                },
+                                "type": "string",
+                                "format": "autocomplete",
+                                "range": "Category:Category"
+                            },
+                            "omit_uuid": {
+                                "title": "No uuid subfield",
+                                "title*": {
+                                    "de": "Kein uuid-Unterfeld"
+                                },
+                                "description": "Leave out the generated uuid subfield. Set it only where the existing property has none, so that stored entries stay valid.",
+                                "description*": {
+                                    "de": "Lässt das erzeugte uuid-Unterfeld weg. Nur setzen, wenn das vorhandene Attribut keines hat."
+                                },
+                                "type": "boolean",
+                                "format": "checkbox",
+                                "default": false
                             }
                         }
                     }

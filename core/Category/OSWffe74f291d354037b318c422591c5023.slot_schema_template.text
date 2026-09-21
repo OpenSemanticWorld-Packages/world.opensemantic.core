@@ -7,7 +7,7 @@
         "/wiki/{{{.}}}?action=raw\u0026slot=jsonschema"
         {{/each}}{{#if subclass_of}},{{else}}{{#if characteristics}},{{/if}}{{/if}}{
         {{#join properties}}
-            {{#if base_class}}"{{name}}": {"@id": "Property:HasStatement", "@type": "@id", "@context": {
+            {{#if instance_property}}"{{name}}": {"@id": "Property:HasStatement", "@type": "@id", "@context": {
                 "{{#if subfield_prefix}}{{{subfield_prefix}}}{{else}}{{{name}}}{{/if}}_instance_property": "Property:HasProperty",
                 "{{#if subfield_prefix}}{{{subfield_prefix}}}{{else}}{{{name}}}{{/if}}_instance": "Property:HasObject"
             }}{{else}}{{#if rdf_property}}"{{name}}": "{{rdf_property}}"{{/if}}{{/if}}
@@ -54,7 +54,7 @@
         }
         {{#each properties}},
         "{{{name}}}": {
-            {{#if base_class}}
+            {{#if instance_property}}
             {{#if array}}"type": "array", "format": "tabs", "items": {
             {{/if}}"type": "object",
             "title": "{{{name}}}"
@@ -70,13 +70,13 @@
             	{{/each}}
             }{{/if}},
             "id": "{{{name}}}",
-            "required": ["uuid", "{{#if subfield_prefix}}{{{subfield_prefix}}}{{else}}{{{name}}}{{/if}}_instance_property", "{{#if subfield_prefix}}{{{subfield_prefix}}}{{else}}{{{name}}}{{/if}}_instance"],
+            "required": [{{#unless omit_uuid}}"uuid", {{/unless}}"{{#if subfield_prefix}}{{{subfield_prefix}}}{{else}}{{{name}}}{{/if}}_instance_property", "{{#if subfield_prefix}}{{{subfield_prefix}}}{{else}}{{{name}}}{{/if}}_instance"],
             "properties": {
-                "uuid": {
+                {{#unless omit_uuid}}"uuid": {
                     "title": "UUID", "type": "string", "format": "uuid",
                     "dynamic_template": "{{{{raw}}}}{{_uuid_}}{{{{/raw}}}}",
                     "options": {"hidden": true}
-                },
+                },{{/unless}}
                 {{#if context_label}}
                 "label": {"title": "Label", "type": "array", "format": "table",
                     "items": {"$ref": "/wiki/JsonSchema:Label?action=raw"}},
@@ -85,7 +85,11 @@
                 {{/if}}
                 "{{#if subfield_prefix}}{{{subfield_prefix}}}{{else}}{{{name}}}{{/if}}_type": {
                     "title": "Type", "type": "string", "format": "autocomplete",
-                    "subclassof_range": "{{{base_class}}}"
+                    {{#if base_class_from}}"range": "Category:Category",
+                    "watch": {"{{{name}}}_base_": "{{{base_class_from}}}"},
+                    "options": {"autocomplete": {"query": "[[:$({{{name}}}_base_)]]OR[[SubClassOf::$({{{name}}}_base_)]]OR[[SubClassOf.SubClassOf::$({{{name}}}_base_)]]OR[[SubClassOf.SubClassOf.SubClassOf::$({{{name}}}_base_)]]OR[[SubClassOf.SubClassOf.SubClassOf.SubClassOf::$({{{name}}}_base_)]]OR[[SubClassOf.SubClassOf.SubClassOf.SubClassOf.SubClassOf::$({{{name}}}_base_)]]"}}
+                    {{else}}"subclassof_range": "{{{base_class}}}"
+                    {{/if}}
                     {{#if default_type}}, "default": "{{{default_type}}}"{{/if}}
                 },
                 "{{#if subfield_prefix}}{{{subfield_prefix}}}{{else}}{{{name}}}{{/if}}_instance_property": {
@@ -94,7 +98,7 @@
                 },
                 "{{#if subfield_prefix}}{{{subfield_prefix}}}{{else}}{{{name}}}{{/if}}_instance": {
                     "title": "Instance", "type": "string", "format": "autocomplete",
-                    "range": "{{#if default_type}}{{{default_type}}}{{else}}{{{base_class}}}{{/if}}",
+                    "range": "{{#if instance_range}}{{{instance_range}}}{{else}}{{#if default_type}}{{{default_type}}}{{else}}{{{base_class}}}{{/if}}{{/if}}",
                     "watch": {"{{{name}}}_type_": "{{{name}}}.{{#if subfield_prefix}}{{{subfield_prefix}}}{{else}}{{{name}}}{{/if}}_type"},
                     "options": {"autocomplete": {"query": "[[$({{{name}}}_type_)]]|?Display_title_of=label|?HasImage=image|?HasDescription=description"}}
                 }
