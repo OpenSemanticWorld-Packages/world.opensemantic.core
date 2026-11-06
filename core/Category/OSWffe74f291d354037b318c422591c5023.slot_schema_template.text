@@ -1,3 +1,17 @@
+{{#if hand_authored}}
+{
+    "allOf": [{"$ref": "#/$defs/manual"}],
+    "uuid": "{{{uuid}}}",
+    "title": "{{{name}}}",
+    "title*": {
+        {{#each label}}"{{{lang}}}": "{{{text}}}"{{#unless @last}},{{/unless}}{{/each}}
+    },
+    "description": "{{{description.[0].text}}}",
+    "description*": {
+        {{#each description}}"{{{lang}}}": "{{{text}}}"{{#unless @last}},{{/unless}}{{/each}}
+    }
+}
+{{else}}
 {
     "@context": [
     	{{#each subclass_of}}
@@ -55,8 +69,8 @@
         {{#each properties}},
         "{{{name}}}": {
             {{#if instance_property}}
-            {{#if array}}"type": "array", "format": "tabs", "items": {
-            {{/if}}"type": "object",
+            {{#if array}}"type": "array", "format": "tabs", {{#if eval_template}}"eval_template": {"type": "{{{eval_template.type}}}"{{#if eval_template.mode}}, "mode": "{{{eval_template.mode}}}"{{/if}}, "value": "{{{eval_template.value}}}"}, {{/if}}"items": {
+            {{else}}{{#if eval_template}}"eval_template": {"type": "{{{eval_template.type}}}"{{#if eval_template.mode}}, "mode": "{{{eval_template.mode}}}"{{/if}}, "value": "{{{eval_template.value}}}"}, {{/if}}{{/if}}"type": "object",
             "title": "{{{name}}}"
             {{#if label}}, "title*": {
             	{{#each label}}
@@ -108,8 +122,8 @@
             }
             {{#if array}} } {{/if}}
             {{else}}
-            {{#if array}}"type": "array", "items": {
-            {{/if}}
+            {{#if array}}"type": "array", {{#if eval_template}}"eval_template": {"type": "{{{eval_template.type}}}"{{#if eval_template.mode}}, "mode": "{{{eval_template.mode}}}"{{/if}}, "value": "{{{eval_template.value}}}"}, {{/if}}"items": {
+            {{else}}{{#if eval_template}}"eval_template": {"type": "{{{eval_template.type}}}"{{#if eval_template.mode}}, "mode": "{{{eval_template.mode}}}"{{/if}}, "value": "{{{eval_template.value}}}"}, {{/if}}{{/if}}
             "title":  "{{{name}}}"
             {{#if label}}, "title*": {
             	{{#each label}}
@@ -141,3 +155,4 @@
     	{{/each}}
     }
 }
+{{/if}}

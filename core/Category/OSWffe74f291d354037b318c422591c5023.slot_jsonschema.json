@@ -155,6 +155,19 @@
                 "subclassof_range": "Category:OSW93ccae36243542ceac6c951450a81d47"
             }
         },
+        "hand_authored": {
+            "title": "Hand-authored schema",
+            "title*": {
+                "de": "Handgeschriebenes Schema"
+            },
+            "description": "If set, the schema is not generated from the properties. It is written by hand to $defs/manual and this category only adds metadata and a reference to it.",
+            "description*": {
+                "de": "Wenn gesetzt, wird das Schema nicht aus den Attributen erzeugt. Es wird von Hand in $defs/manual geschrieben und diese Kategorie ergänzt nur Metadaten und einen Verweis darauf."
+            },
+            "type": "boolean",
+            "format": "checkbox",
+            "default": false
+        },
         "properties": {
             "title": "Own properties",
             "title*": {
@@ -368,6 +381,54 @@
                             "de": "Gibt an, ob dieses Attribut mehrere Werte enthalten kann."
                         },
                         "default": false
+                    },
+                    "eval_template": {
+                        "title": "Display template",
+                        "title*": {
+                            "de": "Anzeige-Template"
+                        },
+                        "description": "Optional. Template that renders the value of this property for display or storage. It is copied to the generated property schema.",
+                        "description*": {
+                            "de": "Optional. Template, das den Wert dieses Attributs für Anzeige oder Speicherung erzeugt. Es wird in das erzeugte Attribut-Schema kopiert."
+                        },
+                        "type": "object",
+                        "required": [
+                            "type",
+                            "value"
+                        ],
+                        "properties": {
+                            "type": {
+                                "title": "Type",
+                                "title*": {
+                                    "de": "Typ"
+                                },
+                                "type": "string",
+                                "enum": [
+                                    "mustache-wikitext",
+                                    "mustache",
+                                    "wikitext"
+                                ]
+                            },
+                            "mode": {
+                                "title": "Mode",
+                                "title*": {
+                                    "de": "Modus"
+                                },
+                                "type": "string",
+                                "enum": [
+                                    "render",
+                                    "store"
+                                ]
+                            },
+                            "value": {
+                                "title": "Template",
+                                "title*": {
+                                    "de": "Template"
+                                },
+                                "type": "string",
+                                "format": "textarea"
+                            }
+                        }
                     }
                 },
                 "oneOf": [
