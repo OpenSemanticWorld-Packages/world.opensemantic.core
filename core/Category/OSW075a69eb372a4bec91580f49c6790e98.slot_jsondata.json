@@ -1,0 +1,21 @@
+{
+    "type": [
+        "Category:OSWffe74f291d354037b318c422591c5023"
+    ],
+    "subclass_of": [
+        "Category:OSW93ccae36243542ceac6c951450a81d47"
+    ],
+    "uuid": "075a69eb-372a-4bec-9158-0f49c6790e98",
+    "name": "BestBeforeDate",
+    "label": [
+        {
+            "text": "Best-before date",
+            "lang": "en"
+        },
+        {
+            "text": "Mindesthaltbarkeitsdatum",
+            "lang": "de"
+        }
+    ],
+    "hand_authored": true
+}

@@ -1,0 +1,21 @@
+{
+    "type": [
+        "Category:OSWffe74f291d354037b318c422591c5023"
+    ],
+    "subclass_of": [
+        "Category:OSW93ccae36243542ceac6c951450a81d47"
+    ],
+    "uuid": "3a1c8205-3ff2-4b4e-b942-52bb20357c1e",
+    "name": "EndDateTime",
+    "label": [
+        {
+            "text": "End date and time",
+            "lang": "en"
+        },
+        {
+            "text": "Ende (Datum und Uhrzeit)",
+            "lang": "de"
+        }
+    ],
+    "hand_authored": true
+}

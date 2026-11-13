@@ -1,0 +1,55 @@
+{
+    "type": [
+        "Category:OSWffe74f291d354037b318c422591c5023"
+    ],
+    "subclass_of": [
+        "Category:OSW93ccae36243542ceac6c951450a81d47"
+    ],
+    "uuid": "ff47d385-92db-4685-bf7a-0c9f685f99f7",
+    "name": "Instructions",
+    "label": [
+        {
+            "text": "Instructions",
+            "lang": "en"
+        },
+        {
+            "text": "Anleitung",
+            "lang": "de"
+        }
+    ],
+    "description": [
+        {
+            "text": "A list of steps to be performed, e.g., the setup instructions.",
+            "lang": "en"
+        },
+        {
+            "text": "Eine Liste auszuführenden Schritte, z. B. die Einrichtungsanweisungen.",
+            "lang": "de"
+        }
+    ],
+    "properties": [
+        {
+            "uuid": "19eca842-5d8c-4a5c-8e11-413f3a288b64",
+            "name": "instructions",
+            "label": [
+                {
+                    "text": "Instructions",
+                    "lang": "en"
+                },
+                {
+                    "text": "Anleitung",
+                    "lang": "de"
+                }
+            ],
+            "array": true,
+            "type": "object",
+            "characteristic": "Category:OSWecdd611a465343d6b7b7030d4486218c",
+            "eval_template": {
+                "type": "mustache-wikitext",
+                "mode": "render",
+                "value": "{{=<% %>=}} <%={{ }}=%>  {{#instructions}}[[:{{{.}}}]];{{/instructions}} {{=<% %>=}} <%={{ }}=%>"
+            },
+            "rdf_property": "Property:HasInstructions"
+        }
+    ]
+}

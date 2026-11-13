@@ -1,0 +1,45 @@
+{
+    "type": [
+        "Category:OSWffe74f291d354037b318c422591c5023"
+    ],
+    "subclass_of": [
+        "Category:OSW93ccae36243542ceac6c951450a81d47"
+    ],
+    "uuid": "a24fe080-dfb1-4609-80b6-d0307608aae9",
+    "name": "DataSheet",
+    "label": [
+        {
+            "text": "Data sheet",
+            "lang": "en"
+        },
+        {
+            "text": "Datenblatt",
+            "lang": "de"
+        }
+    ],
+    "properties": [
+        {
+            "uuid": "c7c7f319-a88d-44ba-804d-9ad393fd7613",
+            "name": "data_sheet",
+            "label": [
+                {
+                    "text": "Data sheet",
+                    "lang": "en"
+                },
+                {
+                    "text": "Datenblatt",
+                    "lang": "de"
+                }
+            ],
+            "array": true,
+            "type": "object",
+            "characteristic": "Category:OSWecdd611a465343d6b7b7030d4486218c",
+            "eval_template": {
+                "type": "mustache-wikitext",
+                "mode": "render",
+                "value": "{{=<% %>=}} <%={{ }}=%>  {{#data_sheet}}[[:{{{.}}}]];{{/data_sheet}} {{=<% %>=}} <%={{ }}=%>"
+            },
+            "rdf_property": "Property:HasDataSheet"
+        }
+    ]
+}

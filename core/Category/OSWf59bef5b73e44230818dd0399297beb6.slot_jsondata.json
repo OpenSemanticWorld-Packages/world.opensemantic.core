@@ -1,0 +1,55 @@
+{
+    "type": [
+        "Category:OSWffe74f291d354037b318c422591c5023"
+    ],
+    "subclass_of": [
+        "Category:OSW93ccae36243542ceac6c951450a81d47"
+    ],
+    "uuid": "f59bef5b-73e4-4230-818d-d0399297beb6",
+    "name": "Manual",
+    "label": [
+        {
+            "text": "Manual",
+            "lang": "en"
+        },
+        {
+            "text": "Handbuch",
+            "lang": "de"
+        }
+    ],
+    "description": [
+        {
+            "text": "Comprehensive guide that details how to use this item.",
+            "lang": "en"
+        },
+        {
+            "text": "Handbuch, Gerauchsanweisung, Betriebs- oder Bedienungsanleitung mit Einzelheiten zur Verwendung dieses Gegenstands.",
+            "lang": "de"
+        }
+    ],
+    "properties": [
+        {
+            "uuid": "672598dc-4764-4822-b991-d7ca3d33cb14",
+            "name": "manual",
+            "label": [
+                {
+                    "text": "Manual",
+                    "lang": "en"
+                },
+                {
+                    "text": "Handbuch",
+                    "lang": "de"
+                }
+            ],
+            "array": true,
+            "type": "object",
+            "characteristic": "Category:OSWecdd611a465343d6b7b7030d4486218c",
+            "eval_template": {
+                "type": "mustache-wikitext",
+                "mode": "render",
+                "value": "{{=<% %>=}} <%={{ }}=%>  {{#manual}}[[:{{{.}}}]];{{/manual}} {{=<% %>=}} <%={{ }}=%>"
+            },
+            "rdf_property": "Property:HasManual"
+        }
+    ]
+}

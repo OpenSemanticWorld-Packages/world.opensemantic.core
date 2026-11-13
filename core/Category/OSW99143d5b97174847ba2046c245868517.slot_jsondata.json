@@ -1,0 +1,31 @@
+{
+    "type": [
+        "Category:OSWffe74f291d354037b318c422591c5023"
+    ],
+    "subclass_of": [
+        "Category:OSW93ccae36243542ceac6c951450a81d47"
+    ],
+    "uuid": "99143d5b-9717-4847-ba20-46c245868517",
+    "name": "TypeNumber",
+    "label": [
+        {
+            "text": "Type number",
+            "lang": "en"
+        },
+        {
+            "text": "Typennummer",
+            "lang": "de"
+        }
+    ],
+    "description": [
+        {
+            "text": "Type or model number as specified by the manufacturer",
+            "lang": "en"
+        },
+        {
+            "text": "Typen- oder Modellnummer wie vom Hersteller angegeben",
+            "lang": "de"
+        }
+    ],
+    "hand_authored": true
+}

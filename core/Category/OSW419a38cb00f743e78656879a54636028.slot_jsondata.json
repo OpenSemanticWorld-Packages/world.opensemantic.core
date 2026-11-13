@@ -1,0 +1,45 @@
+{
+    "type": [
+        "Category:OSWffe74f291d354037b318c422591c5023"
+    ],
+    "subclass_of": [
+        "Category:OSW93ccae36243542ceac6c951450a81d47"
+    ],
+    "uuid": "419a38cb-00f7-43e7-8656-879a54636028",
+    "name": "SafetyDataSheet",
+    "label": [
+        {
+            "text": "Safety data sheet",
+            "lang": "en"
+        },
+        {
+            "text": "Sicherheitsdatenblatt",
+            "lang": "de"
+        }
+    ],
+    "properties": [
+        {
+            "uuid": "6b6bc5c8-65cd-4ceb-bed0-ae1650aafb61",
+            "name": "safety_data_sheet",
+            "label": [
+                {
+                    "text": "Safety data sheet",
+                    "lang": "en"
+                },
+                {
+                    "text": "Sicherheitsdatenblatt",
+                    "lang": "de"
+                }
+            ],
+            "array": true,
+            "type": "object",
+            "characteristic": "Category:OSWecdd611a465343d6b7b7030d4486218c",
+            "eval_template": {
+                "type": "mustache-wikitext",
+                "mode": "render",
+                "value": "{{=<% %>=}} <%={{ }}=%>  {{#safety_data_sheet}}[[:{{{.}}}]];{{/safety_data_sheet}} {{=<% %>=}} <%={{ }}=%>"
+            },
+            "rdf_property": "Property:HasSafetyDataSheet"
+        }
+    ]
+}

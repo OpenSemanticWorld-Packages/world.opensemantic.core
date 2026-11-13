@@ -1,0 +1,21 @@
+{
+    "type": [
+        "Category:OSWffe74f291d354037b318c422591c5023"
+    ],
+    "subclass_of": [
+        "Category:OSW93ccae36243542ceac6c951450a81d47"
+    ],
+    "uuid": "f959cf5e-8b77-41ac-b91f-eb31164e25e7",
+    "name": "StartDate",
+    "label": [
+        {
+            "text": "Start date",
+            "lang": "en"
+        },
+        {
+            "text": "Beginn (Datum)",
+            "lang": "de"
+        }
+    ],
+    "hand_authored": true
+}

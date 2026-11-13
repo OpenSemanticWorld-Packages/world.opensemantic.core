@@ -1,0 +1,21 @@
+{
+    "type": [
+        "Category:OSWffe74f291d354037b318c422591c5023"
+    ],
+    "subclass_of": [
+        "Category:OSW93ccae36243542ceac6c951450a81d47"
+    ],
+    "uuid": "89f95e5b-5179-4f41-9d13-819491a30085",
+    "name": "Offer",
+    "label": [
+        {
+            "text": "Offer",
+            "lang": "en"
+        },
+        {
+            "text": "Angebot",
+            "lang": "de"
+        }
+    ],
+    "hand_authored": true
+}

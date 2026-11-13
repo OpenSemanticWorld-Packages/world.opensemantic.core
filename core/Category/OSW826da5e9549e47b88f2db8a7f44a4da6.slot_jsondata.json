@@ -1,0 +1,27 @@
+{
+    "type": [
+        "Category:OSWffe74f291d354037b318c422591c5023"
+    ],
+    "subclass_of": [
+        "Category:OSW93ccae36243542ceac6c951450a81d47"
+    ],
+    "uuid": "826da5e9-549e-47b8-8f2d-b8a7f44a4da6",
+    "name": "SerialNumber",
+    "label": [
+        {
+            "text": "Serial or batch number",
+            "lang": "en"
+        }
+    ],
+    "description": [
+        {
+            "text": "Serial or batch number of the item, as specified by the manufacturer or supplier.",
+            "lang": "en"
+        },
+        {
+            "text": "Serien- oder Chargennummer des Artikels, wie vom Hersteller oder Lieferanten angegeben.",
+            "lang": "de"
+        }
+    ],
+    "hand_authored": true
+}

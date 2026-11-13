@@ -1,0 +1,21 @@
+{
+    "type": [
+        "Category:OSWffe74f291d354037b318c422591c5023"
+    ],
+    "subclass_of": [
+        "Category:OSW93ccae36243542ceac6c951450a81d47"
+    ],
+    "uuid": "6fbb5ede-00bc-40b4-b01e-9f727579e1df",
+    "name": "QuantityProperty",
+    "label": [
+        {
+            "text": "Quantity",
+            "lang": "en"
+        },
+        {
+            "text": "Menge",
+            "lang": "de"
+        }
+    ],
+    "hand_authored": true
+}

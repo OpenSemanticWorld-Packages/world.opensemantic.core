@@ -1,0 +1,31 @@
+{
+    "type": [
+        "Category:OSWffe74f291d354037b318c422591c5023"
+    ],
+    "subclass_of": [
+        "Category:OSW93ccae36243542ceac6c951450a81d47"
+    ],
+    "uuid": "8e80fd41-fa9d-4ddc-8f64-f40eb07cf109",
+    "name": "Identifier",
+    "label": [
+        {
+            "text": "Identifier(s)",
+            "lang": "en"
+        },
+        {
+            "text": "Kennung(en)",
+            "lang": "de"
+        }
+    ],
+    "description": [
+        {
+            "text": "Unique identifier(s) for this item.",
+            "lang": "en"
+        },
+        {
+            "text": "Einzigartige Kennung(en) für dieses Element.",
+            "lang": "de"
+        }
+    ],
+    "hand_authored": true
+}

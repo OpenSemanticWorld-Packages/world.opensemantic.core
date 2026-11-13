@@ -1,0 +1,21 @@
+{
+    "type": [
+        "Category:OSWffe74f291d354037b318c422591c5023"
+    ],
+    "subclass_of": [
+        "Category:OSW93ccae36243542ceac6c951450a81d47"
+    ],
+    "uuid": "69310bcb-9eae-4266-bd14-95f17cc5aed1",
+    "name": "EndDate",
+    "label": [
+        {
+            "text": "End date",
+            "lang": "en"
+        },
+        {
+            "text": "Ende (Datum)",
+            "lang": "de"
+        }
+    ],
+    "hand_authored": true
+}

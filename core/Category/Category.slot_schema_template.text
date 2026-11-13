@@ -1,3 +1,17 @@
+{{#if hand_authored}}
+{
+    "allOf": [{"$ref": "#/$defs/manual"}],
+    "uuid": "{{{uuid}}}",
+    "title": "{{{name}}}",
+    "title*": {
+        {{#each label}}"{{{lang}}}": "{{{text}}}"{{#unless @last}},{{/unless}}{{/each}}
+    },
+    "description": "{{{description.[0].text}}}",
+    "description*": {
+        {{#each description}}"{{{lang}}}": "{{{text}}}"{{#unless @last}},{{/unless}}{{/each}}
+    }
+}
+{{else}}
 {
     "@context": [
     	{{#each subclass_of}}
@@ -35,3 +49,4 @@
         }
     }
 }
+{{/if}}

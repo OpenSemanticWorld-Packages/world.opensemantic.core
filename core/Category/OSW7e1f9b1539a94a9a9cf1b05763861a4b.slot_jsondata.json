@@ -1,0 +1,21 @@
+{
+    "type": [
+        "Category:OSWffe74f291d354037b318c422591c5023"
+    ],
+    "subclass_of": [
+        "Category:OSW93ccae36243542ceac6c951450a81d47"
+    ],
+    "uuid": "7e1f9b15-39a9-4a9a-9cf1-b05763861a4b",
+    "name": "StartDateTime",
+    "label": [
+        {
+            "text": "Start date and time",
+            "lang": "en"
+        },
+        {
+            "text": "Beginn (Datum und Uhrzeit)",
+            "lang": "de"
+        }
+    ],
+    "hand_authored": true
+}

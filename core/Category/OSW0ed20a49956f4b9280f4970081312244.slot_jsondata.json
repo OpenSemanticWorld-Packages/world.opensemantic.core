@@ -1,0 +1,31 @@
+{
+    "type": [
+        "Category:OSWffe74f291d354037b318c422591c5023"
+    ],
+    "subclass_of": [
+        "Category:OSW93ccae36243542ceac6c951450a81d47"
+    ],
+    "uuid": "0ed20a49-956f-4b92-80f4-970081312244",
+    "name": "Duration",
+    "label": [
+        {
+            "text": "Duration",
+            "lang": "en"
+        },
+        {
+            "text": "Dauer",
+            "lang": "de"
+        }
+    ],
+    "description": [
+        {
+            "text": "Fields accept only a certain range of values. If you would like to enter a value that exceeds the maximum, please split the value into the corresponding fields. For convenience, it is possible to enter, e.g., 1.5 hours instead of 1 hour and 30 minutes.",
+            "lang": "en"
+        },
+        {
+            "text": "Die Felder lassen nur einen bestimmten Wertebereich zu. Wenn Sie einen Wert eingeben möchten, der über das Maximum hinausgeht, teilen Sie den Wert bitte in die entsprechenden Felder auf. Der Einfachheit halber können Sie z. B. 1,5 Stunden anstelle von 1 Stunde und 30 Minuten eingeben.",
+            "lang": "de"
+        }
+    ],
+    "hand_authored": true
+}

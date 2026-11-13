@@ -891,6 +891,546 @@
                     }
                 },
                 {
+                    "name": "OSW075a69eb372a4bec91580f49c6790e98",
+                    "label": "BestBeforeDate",
+                    "namespace": "NS_CATEGORY",
+                    "urlPath": "Category/OSW075a69eb372a4bec91580f49c6790e98.slot_main.wikitext",
+                    "slots": {
+                        "footer": {
+                            "urlPath": "Category/OSW075a69eb372a4bec91580f49c6790e98.slot_footer.wikitext"
+                        },
+                        "header": {
+                            "urlPath": "Category/OSW075a69eb372a4bec91580f49c6790e98.slot_header.wikitext"
+                        },
+                        "jsondata": {
+                            "urlPath": "Category/OSW075a69eb372a4bec91580f49c6790e98.slot_jsondata.json"
+                        },
+                        "jsonschema": {
+                            "urlPath": "Category/OSW075a69eb372a4bec91580f49c6790e98.slot_jsonschema.json"
+                        }
+                    }
+                },
+                {
+                    "name": "OSWa24fe080dfb1460980b6d0307608aae9",
+                    "label": "DataSheet",
+                    "namespace": "NS_CATEGORY",
+                    "urlPath": "Category/OSWa24fe080dfb1460980b6d0307608aae9.slot_main.wikitext",
+                    "slots": {
+                        "footer": {
+                            "urlPath": "Category/OSWa24fe080dfb1460980b6d0307608aae9.slot_footer.wikitext"
+                        },
+                        "header": {
+                            "urlPath": "Category/OSWa24fe080dfb1460980b6d0307608aae9.slot_header.wikitext"
+                        },
+                        "jsondata": {
+                            "urlPath": "Category/OSWa24fe080dfb1460980b6d0307608aae9.slot_jsondata.json"
+                        },
+                        "jsonschema": {
+                            "urlPath": "Category/OSWa24fe080dfb1460980b6d0307608aae9.slot_jsonschema.json"
+                        }
+                    }
+                },
+                {
+                    "name": "OSWd3ae01bafb494313893fe15ff3ff0c06",
+                    "label": "Description",
+                    "namespace": "NS_CATEGORY",
+                    "urlPath": "Category/OSWd3ae01bafb494313893fe15ff3ff0c06.slot_main.wikitext",
+                    "slots": {
+                        "footer": {
+                            "urlPath": "Category/OSWd3ae01bafb494313893fe15ff3ff0c06.slot_footer.wikitext"
+                        },
+                        "header": {
+                            "urlPath": "Category/OSWd3ae01bafb494313893fe15ff3ff0c06.slot_header.wikitext"
+                        },
+                        "jsondata": {
+                            "urlPath": "Category/OSWd3ae01bafb494313893fe15ff3ff0c06.slot_jsondata.json"
+                        },
+                        "jsonschema": {
+                            "urlPath": "Category/OSWd3ae01bafb494313893fe15ff3ff0c06.slot_jsonschema.json"
+                        }
+                    }
+                },
+                {
+                    "name": "OSW0ed20a49956f4b9280f4970081312244",
+                    "label": "Duration",
+                    "namespace": "NS_CATEGORY",
+                    "urlPath": "Category/OSW0ed20a49956f4b9280f4970081312244.slot_main.wikitext",
+                    "slots": {
+                        "footer": {
+                            "urlPath": "Category/OSW0ed20a49956f4b9280f4970081312244.slot_footer.wikitext"
+                        },
+                        "header": {
+                            "urlPath": "Category/OSW0ed20a49956f4b9280f4970081312244.slot_header.wikitext"
+                        },
+                        "jsondata": {
+                            "urlPath": "Category/OSW0ed20a49956f4b9280f4970081312244.slot_jsondata.json"
+                        },
+                        "jsonschema": {
+                            "urlPath": "Category/OSW0ed20a49956f4b9280f4970081312244.slot_jsonschema.json"
+                        }
+                    }
+                },
+                {
+                    "name": "OSW69310bcb9eae4266bd1495f17cc5aed1",
+                    "label": "EndDate",
+                    "namespace": "NS_CATEGORY",
+                    "urlPath": "Category/OSW69310bcb9eae4266bd1495f17cc5aed1.slot_main.wikitext",
+                    "slots": {
+                        "footer": {
+                            "urlPath": "Category/OSW69310bcb9eae4266bd1495f17cc5aed1.slot_footer.wikitext"
+                        },
+                        "header": {
+                            "urlPath": "Category/OSW69310bcb9eae4266bd1495f17cc5aed1.slot_header.wikitext"
+                        },
+                        "jsondata": {
+                            "urlPath": "Category/OSW69310bcb9eae4266bd1495f17cc5aed1.slot_jsondata.json"
+                        },
+                        "jsonschema": {
+                            "urlPath": "Category/OSW69310bcb9eae4266bd1495f17cc5aed1.slot_jsonschema.json"
+                        }
+                    }
+                },
+                {
+                    "name": "OSW3a1c82053ff24b4eb94252bb20357c1e",
+                    "label": "EndDateTime",
+                    "namespace": "NS_CATEGORY",
+                    "urlPath": "Category/OSW3a1c82053ff24b4eb94252bb20357c1e.slot_main.wikitext",
+                    "slots": {
+                        "footer": {
+                            "urlPath": "Category/OSW3a1c82053ff24b4eb94252bb20357c1e.slot_footer.wikitext"
+                        },
+                        "header": {
+                            "urlPath": "Category/OSW3a1c82053ff24b4eb94252bb20357c1e.slot_header.wikitext"
+                        },
+                        "jsondata": {
+                            "urlPath": "Category/OSW3a1c82053ff24b4eb94252bb20357c1e.slot_jsondata.json"
+                        },
+                        "jsonschema": {
+                            "urlPath": "Category/OSW3a1c82053ff24b4eb94252bb20357c1e.slot_jsonschema.json"
+                        }
+                    }
+                },
+                {
+                    "name": "OSW7f8f0e1d348346689fc2a4bfaca6a560",
+                    "label": "Formula",
+                    "namespace": "NS_CATEGORY",
+                    "urlPath": "Category/OSW7f8f0e1d348346689fc2a4bfaca6a560.slot_main.wikitext",
+                    "slots": {
+                        "footer": {
+                            "urlPath": "Category/OSW7f8f0e1d348346689fc2a4bfaca6a560.slot_footer.wikitext"
+                        },
+                        "header": {
+                            "urlPath": "Category/OSW7f8f0e1d348346689fc2a4bfaca6a560.slot_header.wikitext"
+                        },
+                        "jsondata": {
+                            "urlPath": "Category/OSW7f8f0e1d348346689fc2a4bfaca6a560.slot_jsondata.json"
+                        },
+                        "jsonschema": {
+                            "urlPath": "Category/OSW7f8f0e1d348346689fc2a4bfaca6a560.slot_jsonschema.json"
+                        }
+                    }
+                },
+                {
+                    "name": "OSW8e80fd41fa9d4ddc8f64f40eb07cf109",
+                    "label": "Identifier",
+                    "namespace": "NS_CATEGORY",
+                    "urlPath": "Category/OSW8e80fd41fa9d4ddc8f64f40eb07cf109.slot_main.wikitext",
+                    "slots": {
+                        "footer": {
+                            "urlPath": "Category/OSW8e80fd41fa9d4ddc8f64f40eb07cf109.slot_footer.wikitext"
+                        },
+                        "header": {
+                            "urlPath": "Category/OSW8e80fd41fa9d4ddc8f64f40eb07cf109.slot_header.wikitext"
+                        },
+                        "jsondata": {
+                            "urlPath": "Category/OSW8e80fd41fa9d4ddc8f64f40eb07cf109.slot_jsondata.json"
+                        },
+                        "jsonschema": {
+                            "urlPath": "Category/OSW8e80fd41fa9d4ddc8f64f40eb07cf109.slot_jsonschema.json"
+                        }
+                    }
+                },
+                {
+                    "name": "OSWff47d38592db4685bf7a0c9f685f99f7",
+                    "label": "Instructions",
+                    "namespace": "NS_CATEGORY",
+                    "urlPath": "Category/OSWff47d38592db4685bf7a0c9f685f99f7.slot_main.wikitext",
+                    "slots": {
+                        "footer": {
+                            "urlPath": "Category/OSWff47d38592db4685bf7a0c9f685f99f7.slot_footer.wikitext"
+                        },
+                        "header": {
+                            "urlPath": "Category/OSWff47d38592db4685bf7a0c9f685f99f7.slot_header.wikitext"
+                        },
+                        "jsondata": {
+                            "urlPath": "Category/OSWff47d38592db4685bf7a0c9f685f99f7.slot_jsondata.json"
+                        },
+                        "jsonschema": {
+                            "urlPath": "Category/OSWff47d38592db4685bf7a0c9f685f99f7.slot_jsonschema.json"
+                        }
+                    }
+                },
+                {
+                    "name": "OSWe6535091df7c48c797abbd2737716ee6",
+                    "label": "LabProcess",
+                    "namespace": "NS_CATEGORY",
+                    "urlPath": "Category/OSWe6535091df7c48c797abbd2737716ee6.slot_main.wikitext",
+                    "slots": {
+                        "footer": {
+                            "urlPath": "Category/OSWe6535091df7c48c797abbd2737716ee6.slot_footer.wikitext"
+                        },
+                        "header": {
+                            "urlPath": "Category/OSWe6535091df7c48c797abbd2737716ee6.slot_header.wikitext"
+                        },
+                        "jsondata": {
+                            "urlPath": "Category/OSWe6535091df7c48c797abbd2737716ee6.slot_jsondata.json"
+                        },
+                        "jsonschema": {
+                            "urlPath": "Category/OSWe6535091df7c48c797abbd2737716ee6.slot_jsonschema.json"
+                        }
+                    }
+                },
+                {
+                    "name": "OSW1580a5b625db48dc8b04ffe7b16c372b",
+                    "label": "Label",
+                    "namespace": "NS_CATEGORY",
+                    "urlPath": "Category/OSW1580a5b625db48dc8b04ffe7b16c372b.slot_main.wikitext",
+                    "slots": {
+                        "footer": {
+                            "urlPath": "Category/OSW1580a5b625db48dc8b04ffe7b16c372b.slot_footer.wikitext"
+                        },
+                        "header": {
+                            "urlPath": "Category/OSW1580a5b625db48dc8b04ffe7b16c372b.slot_header.wikitext"
+                        },
+                        "jsondata": {
+                            "urlPath": "Category/OSW1580a5b625db48dc8b04ffe7b16c372b.slot_jsondata.json"
+                        },
+                        "jsonschema": {
+                            "urlPath": "Category/OSW1580a5b625db48dc8b04ffe7b16c372b.slot_jsonschema.json"
+                        }
+                    }
+                },
+                {
+                    "name": "OSWf59bef5b73e44230818dd0399297beb6",
+                    "label": "Manual",
+                    "namespace": "NS_CATEGORY",
+                    "urlPath": "Category/OSWf59bef5b73e44230818dd0399297beb6.slot_main.wikitext",
+                    "slots": {
+                        "footer": {
+                            "urlPath": "Category/OSWf59bef5b73e44230818dd0399297beb6.slot_footer.wikitext"
+                        },
+                        "header": {
+                            "urlPath": "Category/OSWf59bef5b73e44230818dd0399297beb6.slot_header.wikitext"
+                        },
+                        "jsondata": {
+                            "urlPath": "Category/OSWf59bef5b73e44230818dd0399297beb6.slot_jsondata.json"
+                        },
+                        "jsonschema": {
+                            "urlPath": "Category/OSWf59bef5b73e44230818dd0399297beb6.slot_jsonschema.json"
+                        }
+                    }
+                },
+                {
+                    "name": "OSWd6d6c786fdd3441ca924a1e216faca01",
+                    "label": "Manufacturer",
+                    "namespace": "NS_CATEGORY",
+                    "urlPath": "Category/OSWd6d6c786fdd3441ca924a1e216faca01.slot_main.wikitext",
+                    "slots": {
+                        "footer": {
+                            "urlPath": "Category/OSWd6d6c786fdd3441ca924a1e216faca01.slot_footer.wikitext"
+                        },
+                        "header": {
+                            "urlPath": "Category/OSWd6d6c786fdd3441ca924a1e216faca01.slot_header.wikitext"
+                        },
+                        "jsondata": {
+                            "urlPath": "Category/OSWd6d6c786fdd3441ca924a1e216faca01.slot_jsondata.json"
+                        },
+                        "jsonschema": {
+                            "urlPath": "Category/OSWd6d6c786fdd3441ca924a1e216faca01.slot_jsonschema.json"
+                        }
+                    }
+                },
+                {
+                    "name": "OSW6585543a6c0e405e9f48b581d1ddc94d",
+                    "label": "Meta",
+                    "namespace": "NS_CATEGORY",
+                    "urlPath": "Category/OSW6585543a6c0e405e9f48b581d1ddc94d.slot_main.wikitext",
+                    "slots": {
+                        "footer": {
+                            "urlPath": "Category/OSW6585543a6c0e405e9f48b581d1ddc94d.slot_footer.wikitext"
+                        },
+                        "header": {
+                            "urlPath": "Category/OSW6585543a6c0e405e9f48b581d1ddc94d.slot_header.wikitext"
+                        },
+                        "jsondata": {
+                            "urlPath": "Category/OSW6585543a6c0e405e9f48b581d1ddc94d.slot_jsondata.json"
+                        },
+                        "jsonschema": {
+                            "urlPath": "Category/OSW6585543a6c0e405e9f48b581d1ddc94d.slot_jsonschema.json"
+                        }
+                    }
+                },
+                {
+                    "name": "OSW3c93090b1b9d4e6b80dea8833586f6a6",
+                    "label": "MultiLangProperty",
+                    "namespace": "NS_CATEGORY",
+                    "urlPath": "Category/OSW3c93090b1b9d4e6b80dea8833586f6a6.slot_main.wikitext",
+                    "slots": {
+                        "footer": {
+                            "urlPath": "Category/OSW3c93090b1b9d4e6b80dea8833586f6a6.slot_footer.wikitext"
+                        },
+                        "header": {
+                            "urlPath": "Category/OSW3c93090b1b9d4e6b80dea8833586f6a6.slot_header.wikitext"
+                        },
+                        "jsondata": {
+                            "urlPath": "Category/OSW3c93090b1b9d4e6b80dea8833586f6a6.slot_jsondata.json"
+                        },
+                        "jsonschema": {
+                            "urlPath": "Category/OSW3c93090b1b9d4e6b80dea8833586f6a6.slot_jsonschema.json"
+                        }
+                    }
+                },
+                {
+                    "name": "OSW89f95e5b51794f419d13819491a30085",
+                    "label": "Offer",
+                    "namespace": "NS_CATEGORY",
+                    "urlPath": "Category/OSW89f95e5b51794f419d13819491a30085.slot_main.wikitext",
+                    "slots": {
+                        "footer": {
+                            "urlPath": "Category/OSW89f95e5b51794f419d13819491a30085.slot_footer.wikitext"
+                        },
+                        "header": {
+                            "urlPath": "Category/OSW89f95e5b51794f419d13819491a30085.slot_header.wikitext"
+                        },
+                        "jsondata": {
+                            "urlPath": "Category/OSW89f95e5b51794f419d13819491a30085.slot_jsondata.json"
+                        },
+                        "jsonschema": {
+                            "urlPath": "Category/OSW89f95e5b51794f419d13819491a30085.slot_jsonschema.json"
+                        }
+                    }
+                },
+                {
+                    "name": "OSW142896183b2b4d8eb2b5dd16f744f5ee",
+                    "label": "PostalAddress",
+                    "namespace": "NS_CATEGORY",
+                    "urlPath": "Category/OSW142896183b2b4d8eb2b5dd16f744f5ee.slot_main.wikitext",
+                    "slots": {
+                        "footer": {
+                            "urlPath": "Category/OSW142896183b2b4d8eb2b5dd16f744f5ee.slot_footer.wikitext"
+                        },
+                        "header": {
+                            "urlPath": "Category/OSW142896183b2b4d8eb2b5dd16f744f5ee.slot_header.wikitext"
+                        },
+                        "jsondata": {
+                            "urlPath": "Category/OSW142896183b2b4d8eb2b5dd16f744f5ee.slot_jsondata.json"
+                        },
+                        "jsonschema": {
+                            "urlPath": "Category/OSW142896183b2b4d8eb2b5dd16f744f5ee.slot_jsonschema.json"
+                        }
+                    }
+                },
+                {
+                    "name": "OSW83e4e22f8737448d95cae7837cc50754",
+                    "label": "PrefectWorkflowRuns",
+                    "namespace": "NS_CATEGORY",
+                    "urlPath": "Category/OSW83e4e22f8737448d95cae7837cc50754.slot_main.wikitext",
+                    "slots": {
+                        "footer": {
+                            "urlPath": "Category/OSW83e4e22f8737448d95cae7837cc50754.slot_footer.wikitext"
+                        },
+                        "header": {
+                            "urlPath": "Category/OSW83e4e22f8737448d95cae7837cc50754.slot_header.wikitext"
+                        },
+                        "jsondata": {
+                            "urlPath": "Category/OSW83e4e22f8737448d95cae7837cc50754.slot_jsondata.json"
+                        },
+                        "jsonschema": {
+                            "urlPath": "Category/OSW83e4e22f8737448d95cae7837cc50754.slot_jsonschema.json"
+                        }
+                    }
+                },
+                {
+                    "name": "OSW6fbb5ede00bc40b4b01e9f727579e1df",
+                    "label": "QuantityProperty",
+                    "namespace": "NS_CATEGORY",
+                    "urlPath": "Category/OSW6fbb5ede00bc40b4b01e9f727579e1df.slot_main.wikitext",
+                    "slots": {
+                        "footer": {
+                            "urlPath": "Category/OSW6fbb5ede00bc40b4b01e9f727579e1df.slot_footer.wikitext"
+                        },
+                        "header": {
+                            "urlPath": "Category/OSW6fbb5ede00bc40b4b01e9f727579e1df.slot_header.wikitext"
+                        },
+                        "jsondata": {
+                            "urlPath": "Category/OSW6fbb5ede00bc40b4b01e9f727579e1df.slot_jsondata.json"
+                        },
+                        "jsonschema": {
+                            "urlPath": "Category/OSW6fbb5ede00bc40b4b01e9f727579e1df.slot_jsonschema.json"
+                        }
+                    }
+                },
+                {
+                    "name": "OSW419a38cb00f743e78656879a54636028",
+                    "label": "SafetyDataSheet",
+                    "namespace": "NS_CATEGORY",
+                    "urlPath": "Category/OSW419a38cb00f743e78656879a54636028.slot_main.wikitext",
+                    "slots": {
+                        "footer": {
+                            "urlPath": "Category/OSW419a38cb00f743e78656879a54636028.slot_footer.wikitext"
+                        },
+                        "header": {
+                            "urlPath": "Category/OSW419a38cb00f743e78656879a54636028.slot_header.wikitext"
+                        },
+                        "jsondata": {
+                            "urlPath": "Category/OSW419a38cb00f743e78656879a54636028.slot_jsondata.json"
+                        },
+                        "jsonschema": {
+                            "urlPath": "Category/OSW419a38cb00f743e78656879a54636028.slot_jsonschema.json"
+                        }
+                    }
+                },
+                {
+                    "name": "OSW826da5e9549e47b88f2db8a7f44a4da6",
+                    "label": "SerialNumber",
+                    "namespace": "NS_CATEGORY",
+                    "urlPath": "Category/OSW826da5e9549e47b88f2db8a7f44a4da6.slot_main.wikitext",
+                    "slots": {
+                        "footer": {
+                            "urlPath": "Category/OSW826da5e9549e47b88f2db8a7f44a4da6.slot_footer.wikitext"
+                        },
+                        "header": {
+                            "urlPath": "Category/OSW826da5e9549e47b88f2db8a7f44a4da6.slot_header.wikitext"
+                        },
+                        "jsondata": {
+                            "urlPath": "Category/OSW826da5e9549e47b88f2db8a7f44a4da6.slot_jsondata.json"
+                        },
+                        "jsonschema": {
+                            "urlPath": "Category/OSW826da5e9549e47b88f2db8a7f44a4da6.slot_jsonschema.json"
+                        }
+                    }
+                },
+                {
+                    "name": "OSWf959cf5e8b7741acb91feb31164e25e7",
+                    "label": "StartDate",
+                    "namespace": "NS_CATEGORY",
+                    "urlPath": "Category/OSWf959cf5e8b7741acb91feb31164e25e7.slot_main.wikitext",
+                    "slots": {
+                        "footer": {
+                            "urlPath": "Category/OSWf959cf5e8b7741acb91feb31164e25e7.slot_footer.wikitext"
+                        },
+                        "header": {
+                            "urlPath": "Category/OSWf959cf5e8b7741acb91feb31164e25e7.slot_header.wikitext"
+                        },
+                        "jsondata": {
+                            "urlPath": "Category/OSWf959cf5e8b7741acb91feb31164e25e7.slot_jsondata.json"
+                        },
+                        "jsonschema": {
+                            "urlPath": "Category/OSWf959cf5e8b7741acb91feb31164e25e7.slot_jsonschema.json"
+                        }
+                    }
+                },
+                {
+                    "name": "OSW7e1f9b1539a94a9a9cf1b05763861a4b",
+                    "label": "StartDateTime",
+                    "namespace": "NS_CATEGORY",
+                    "urlPath": "Category/OSW7e1f9b1539a94a9a9cf1b05763861a4b.slot_main.wikitext",
+                    "slots": {
+                        "footer": {
+                            "urlPath": "Category/OSW7e1f9b1539a94a9a9cf1b05763861a4b.slot_footer.wikitext"
+                        },
+                        "header": {
+                            "urlPath": "Category/OSW7e1f9b1539a94a9a9cf1b05763861a4b.slot_header.wikitext"
+                        },
+                        "jsondata": {
+                            "urlPath": "Category/OSW7e1f9b1539a94a9a9cf1b05763861a4b.slot_jsondata.json"
+                        },
+                        "jsonschema": {
+                            "urlPath": "Category/OSW7e1f9b1539a94a9a9cf1b05763861a4b.slot_jsonschema.json"
+                        }
+                    }
+                },
+                {
+                    "name": "OSW42c7ae816e094c67adfb411007fd22ee",
+                    "label": "Statement",
+                    "namespace": "NS_CATEGORY",
+                    "urlPath": "Category/OSW42c7ae816e094c67adfb411007fd22ee.slot_main.wikitext",
+                    "slots": {
+                        "footer": {
+                            "urlPath": "Category/OSW42c7ae816e094c67adfb411007fd22ee.slot_footer.wikitext"
+                        },
+                        "header": {
+                            "urlPath": "Category/OSW42c7ae816e094c67adfb411007fd22ee.slot_header.wikitext"
+                        },
+                        "jsondata": {
+                            "urlPath": "Category/OSW42c7ae816e094c67adfb411007fd22ee.slot_jsondata.json"
+                        },
+                        "jsonschema": {
+                            "urlPath": "Category/OSW42c7ae816e094c67adfb411007fd22ee.slot_jsonschema.json"
+                        }
+                    }
+                },
+                {
+                    "name": "OSW99143d5b97174847ba2046c245868517",
+                    "label": "TypeNumber",
+                    "namespace": "NS_CATEGORY",
+                    "urlPath": "Category/OSW99143d5b97174847ba2046c245868517.slot_main.wikitext",
+                    "slots": {
+                        "footer": {
+                            "urlPath": "Category/OSW99143d5b97174847ba2046c245868517.slot_footer.wikitext"
+                        },
+                        "header": {
+                            "urlPath": "Category/OSW99143d5b97174847ba2046c245868517.slot_header.wikitext"
+                        },
+                        "jsondata": {
+                            "urlPath": "Category/OSW99143d5b97174847ba2046c245868517.slot_jsondata.json"
+                        },
+                        "jsonschema": {
+                            "urlPath": "Category/OSW99143d5b97174847ba2046c245868517.slot_jsonschema.json"
+                        }
+                    }
+                },
+                {
+                    "name": "OSWc15c819d936e40d9a094f8fe45bbc455",
+                    "label": "UuidUriProperty",
+                    "namespace": "NS_CATEGORY",
+                    "urlPath": "Category/OSWc15c819d936e40d9a094f8fe45bbc455.slot_main.wikitext",
+                    "slots": {
+                        "footer": {
+                            "urlPath": "Category/OSWc15c819d936e40d9a094f8fe45bbc455.slot_footer.wikitext"
+                        },
+                        "header": {
+                            "urlPath": "Category/OSWc15c819d936e40d9a094f8fe45bbc455.slot_header.wikitext"
+                        },
+                        "jsondata": {
+                            "urlPath": "Category/OSWc15c819d936e40d9a094f8fe45bbc455.slot_jsondata.json"
+                        },
+                        "jsonschema": {
+                            "urlPath": "Category/OSWc15c819d936e40d9a094f8fe45bbc455.slot_jsonschema.json"
+                        }
+                    }
+                },
+                {
+                    "name": "OSWecdd611a465343d6b7b7030d4486218c",
+                    "label": "WikiFile",
+                    "namespace": "NS_CATEGORY",
+                    "urlPath": "Category/OSWecdd611a465343d6b7b7030d4486218c.slot_main.wikitext",
+                    "slots": {
+                        "footer": {
+                            "urlPath": "Category/OSWecdd611a465343d6b7b7030d4486218c.slot_footer.wikitext"
+                        },
+                        "header": {
+                            "urlPath": "Category/OSWecdd611a465343d6b7b7030d4486218c.slot_header.wikitext"
+                        },
+                        "jsondata": {
+                            "urlPath": "Category/OSWecdd611a465343d6b7b7030d4486218c.slot_jsondata.json"
+                        },
+                        "jsonschema": {
+                            "urlPath": "Category/OSWecdd611a465343d6b7b7030d4486218c.slot_jsonschema.json"
+                        }
+                    }
+                },
+                {
                     "name": "IsA",
                     "label": "IsA",
                     "namespace": "SMW_NS_PROPERTY",

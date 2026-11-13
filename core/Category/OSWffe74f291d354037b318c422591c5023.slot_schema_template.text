@@ -138,7 +138,7 @@
             }{{/if}}
             {{#if characteristic}}{{#if default_unit}}, "allOf": [{"$ref": "/wiki/{{{characteristic}}}?action=raw\u0026slot=jsonschema"}], "properties": {"unit": {"default": "{{{default_unit}}}"}}{{else}}, "$ref": "/wiki/{{{characteristic}}}?action=raw\u0026slot=jsonschema"{{/if}}{{else}}{{#if rdf_property}}, "$ref": "/wiki/{{{rdf_property}}}?action=raw\u0026slot=jsonschema"{{/if}}{{/if}}
             {{#if range}}, "type": "string", "format": "autocomplete", "range": "{{{range}}}"
-            {{else}}{{#if type}}, "type": "{{{type}}}"{{/if}}
+            {{else}}{{#unless characteristic}}{{#if type}}, "type": "{{{type}}}"{{/if}}{{/unless}}
             {{#if format}}, "format": "{{{format}}}"{{/if}}
             {{/if}}
             {{#if pattern}}, "pattern": "{{{pattern}}}"{{/if}}

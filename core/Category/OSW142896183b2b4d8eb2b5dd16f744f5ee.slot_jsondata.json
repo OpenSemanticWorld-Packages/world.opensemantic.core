@@ -1,0 +1,21 @@
+{
+    "type": [
+        "Category:OSWffe74f291d354037b318c422591c5023"
+    ],
+    "subclass_of": [
+        "Category:OSW93ccae36243542ceac6c951450a81d47"
+    ],
+    "uuid": "14289618-3b2b-4d8e-b2b5-dd16f744f5ee",
+    "name": "PostalAddress",
+    "label": [
+        {
+            "text": "Postal address",
+            "lang": "en"
+        },
+        {
+            "text": "Postalische Adresse",
+            "lang": "de"
+        }
+    ],
+    "hand_authored": true
+}

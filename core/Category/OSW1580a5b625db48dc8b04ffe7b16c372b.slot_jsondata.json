@@ -1,0 +1,21 @@
+{
+    "type": [
+        "Category:OSWffe74f291d354037b318c422591c5023"
+    ],
+    "subclass_of": [
+        "Category:OSW93ccae36243542ceac6c951450a81d47"
+    ],
+    "uuid": "1580a5b6-25db-48dc-8b04-ffe7b16c372b",
+    "name": "Label",
+    "label": [
+        {
+            "text": "Label",
+            "lang": "en"
+        },
+        {
+            "text": "Bezeichnung",
+            "lang": "de"
+        }
+    ],
+    "hand_authored": true
+}

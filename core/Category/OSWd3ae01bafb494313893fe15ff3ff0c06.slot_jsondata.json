@@ -1,0 +1,21 @@
+{
+    "type": [
+        "Category:OSWffe74f291d354037b318c422591c5023"
+    ],
+    "subclass_of": [
+        "Category:OSW93ccae36243542ceac6c951450a81d47"
+    ],
+    "uuid": "d3ae01ba-fb49-4313-893f-e15ff3ff0c06",
+    "name": "Description",
+    "label": [
+        {
+            "text": "Description",
+            "lang": "en"
+        },
+        {
+            "text": "Beschreibung",
+            "lang": "de"
+        }
+    ],
+    "hand_authored": true
+}
