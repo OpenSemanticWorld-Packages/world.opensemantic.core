@@ -36,6 +36,7 @@
                 },
                 "instructions": {
                     "type": "array",
+                    "uniqueItems": true,
                     "eval_template": {
                         "type": "mustache-wikitext",
                         "mode": "render",

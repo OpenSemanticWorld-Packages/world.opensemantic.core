@@ -32,6 +32,7 @@
                 }
             ],
             "array": true,
+            "unique_items": true,
             "type": "object",
             "characteristic": "Category:OSWecdd611a465343d6b7b7030d4486218c",
             "eval_template": {

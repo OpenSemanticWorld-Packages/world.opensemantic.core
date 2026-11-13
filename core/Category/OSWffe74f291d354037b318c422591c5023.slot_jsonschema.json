@@ -382,6 +382,19 @@
                         },
                         "default": false
                     },
+                    "unique_items": {
+                        "type": "boolean",
+                        "format": "checkbox",
+                        "title": "Unique items",
+                        "title*": {
+                            "de": "Eindeutige Einträge"
+                        },
+                        "description": "Indicates whether the values of the list must be unique. Applies only if Array is set.",
+                        "description*": {
+                            "de": "Gibt an, ob die Werte der Liste eindeutig sein müssen. Gilt nur, wenn Liste gesetzt ist."
+                        },
+                        "default": false
+                    },
                     "eval_template": {
                         "title": "Display template",
                         "title*": {

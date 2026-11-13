@@ -69,7 +69,7 @@
         {{#each properties}},
         "{{{name}}}": {
             {{#if instance_property}}
-            {{#if array}}"type": "array", "format": "tabs", {{#if eval_template}}"eval_template": {"type": "{{{eval_template.type}}}"{{#if eval_template.mode}}, "mode": "{{{eval_template.mode}}}"{{/if}}, "value": "{{{eval_template.value}}}"}, {{/if}}"items": {
+            {{#if array}}"type": "array", {{#if unique_items}}"uniqueItems": true, {{/if}}"format": "tabs", {{#if eval_template}}"eval_template": {"type": "{{{eval_template.type}}}"{{#if eval_template.mode}}, "mode": "{{{eval_template.mode}}}"{{/if}}, "value": "{{{eval_template.value}}}"}, {{/if}}"items": {
             {{else}}{{#if eval_template}}"eval_template": {"type": "{{{eval_template.type}}}"{{#if eval_template.mode}}, "mode": "{{{eval_template.mode}}}"{{/if}}, "value": "{{{eval_template.value}}}"}, {{/if}}{{/if}}"type": "object",
             "title": "{{{name}}}"
             {{#if label}}, "title*": {
@@ -122,7 +122,7 @@
             }
             {{#if array}} } {{/if}}
             {{else}}
-            {{#if array}}"type": "array", {{#if eval_template}}"eval_template": {"type": "{{{eval_template.type}}}"{{#if eval_template.mode}}, "mode": "{{{eval_template.mode}}}"{{/if}}, "value": "{{{eval_template.value}}}"}, {{/if}}"items": {
+            {{#if array}}"type": "array", {{#if unique_items}}"uniqueItems": true, {{/if}}{{#if eval_template}}"eval_template": {"type": "{{{eval_template.type}}}"{{#if eval_template.mode}}, "mode": "{{{eval_template.mode}}}"{{/if}}, "value": "{{{eval_template.value}}}"}, {{/if}}"items": {
             {{else}}{{#if eval_template}}"eval_template": {"type": "{{{eval_template.type}}}"{{#if eval_template.mode}}, "mode": "{{{eval_template.mode}}}"{{/if}}, "value": "{{{eval_template.value}}}"}, {{/if}}{{/if}}
             "title":  "{{{name}}}"
             {{#if label}}, "title*": {
