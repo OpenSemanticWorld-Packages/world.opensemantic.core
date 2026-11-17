@@ -3,6 +3,12 @@
         "/wiki/Category:OSW93ccae36243542ceac6c951450a81d47?action=raw&slot=jsonschema",
         {
             "manual": "Property:HasManual"
+        },
+        {
+            "manual": {
+                "@id": "Property:HasManual",
+                "@type": "@id"
+            }
         }
     ],
     "$defs": {

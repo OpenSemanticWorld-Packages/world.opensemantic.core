@@ -3,6 +3,12 @@
         "/wiki/Category:OSW93ccae36243542ceac6c951450a81d47?action=raw&slot=jsonschema",
         {
             "data_sheet": "Property:HasDataSheet"
+        },
+        {
+            "data_sheet": {
+                "@id": "Property:HasDataSheet",
+                "@type": "@id"
+            }
         }
     ],
     "$defs": {
