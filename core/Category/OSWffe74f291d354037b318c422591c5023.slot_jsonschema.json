@@ -160,9 +160,9 @@
             "title*": {
                 "de": "Handgeschriebenes Schema"
             },
-            "description": "If set, the schema is not generated from the properties. It is written by hand to $defs/manual and this category only adds metadata and a reference to it.",
+            "description": "If set, the schema is not generated from the properties. It is written by hand at the schema root and this category only adds metadata in $defs/generated.",
             "description*": {
-                "de": "Wenn gesetzt, wird das Schema nicht aus den Attributen erzeugt. Es wird von Hand in $defs/manual geschrieben und diese Kategorie ergänzt nur Metadaten und einen Verweis darauf."
+                "de": "Wenn gesetzt, wird das Schema nicht aus den Attributen erzeugt. Es wird von Hand auf der obersten Ebene des Schemas geschrieben und diese Kategorie ergänzt nur Metadaten in $defs/generated."
             },
             "type": "boolean",
             "format": "checkbox",

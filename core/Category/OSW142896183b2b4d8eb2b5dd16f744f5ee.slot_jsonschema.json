@@ -1,167 +1,4 @@
 {
-    "$defs": {
-        "manual": {
-            "type": "object",
-            "title": "Postal address",
-            "title*": {
-                "en": "Postal address",
-                "de": "Postalische Adresse"
-            },
-            "description": "",
-            "eval_template": {
-                "type": "wikitext",
-                "mode": "render",
-                "value": "{{#if: {{{addressee|}}}|{{{addressee|}}}<br>|}}{{{street_name|}}} {{{house_no|}}}<br>{{#if: {{{address_supplement|}}}|{{{address_supplement|}}}<br>|}}{{{postal_code|}}} {{#if: {{{city|}}} |[[{{{city|}}}]]|{{{city_name|}}} }}, {{#if: {{{region|}}}|[[{{{region|}}}]],&nbsp;|}}{{#if: {{{state|}}}|[[{{{state|}}}]],&nbsp;|}}{{#if: {{{country|}}} |[[{{{country|}}}]]|{{{country_name|}}} }}{{#if: {{{post_office_box_no|}}}|<br>{{#switch:{{USERLANGUAGECODE}}|#default=PO Box No|de=Postfach-Nr.}} {{{post_office_box_no|}}}|}}"
-            },
-            "required": [
-                "uuid"
-            ],
-            "defaultProperties": [
-                "uuid",
-                "street_name",
-                "house_no",
-                "postal_code",
-                "city",
-                "city_name",
-                "country",
-                "country_name",
-                "address_supplement",
-                "state",
-                "region",
-                "post_office_box_no"
-            ],
-            "properties": {
-                "uuid": {
-                    "type": "string",
-                    "format": "uuid",
-                    "options": {
-                        "hidden": true
-                    }
-                },
-                "country": {
-                    "title": "Country",
-                    "title*": {
-                        "en": "Country",
-                        "de": "Land"
-                    },
-                    "type": "string",
-                    "format": "autocomplete",
-                    "range": "Category:OSW0551abcd6f734047825e3ded4c8a0ffe"
-                },
-                "country_name": {
-                    "title": "Country (text)",
-                    "title*": {
-                        "de": "Land (Text)"
-                    },
-                    "type": "string"
-                },
-                "state": {
-                    "title": "State",
-                    "title*": {
-                        "en": "State",
-                        "de": "Bundesland"
-                    },
-                    "type": "string",
-                    "format": "autocomplete",
-                    "range": "Category:OSWab60f9a227954ee0be92344ff6272420"
-                },
-                "region": {
-                    "title": "Region",
-                    "title*": {
-                        "en": "Region",
-                        "de": "Region"
-                    },
-                    "type": "string",
-                    "format": "autocomplete",
-                    "range": "Category:OSW95efaf34e2c7439e8e7967233910e44b"
-                },
-                "post_office_box_no": {
-                    "title": "PO box number",
-                    "title*": {
-                        "en": "PO box number",
-                        "de": "Postfach nummer"
-                    },
-                    "type": "string"
-                },
-                "postal_code": {
-                    "title": "Postal code",
-                    "title*": {
-                        "en": "Postal code",
-                        "de": "Postleitzahl"
-                    },
-                    "type": "string"
-                },
-                "city": {
-                    "title": "City",
-                    "title*": {
-                        "en": "City",
-                        "de": "Stadt"
-                    },
-                    "type": "string",
-                    "format": "autocomplete",
-                    "range": "Category:OSW807f1da5b42e42f296b213ab06ca873b"
-                },
-                "city_name": {
-                    "title": "City (text)",
-                    "title*": {
-                        "de": "Stadt (Text)"
-                    },
-                    "type": "string"
-                },
-                "street_name": {
-                    "title": "Street",
-                    "title*": {
-                        "en": "Street",
-                        "de": "Straße"
-                    },
-                    "type": "string"
-                },
-                "house_no": {
-                    "title": "House number",
-                    "title*": {
-                        "en": "House number",
-                        "de": "Hausnummer"
-                    },
-                    "type": "string"
-                },
-                "address_supplement": {
-                    "title": "Address supplement",
-                    "title*": {
-                        "en": "Address supplement",
-                        "de": "Adresszusatz"
-                    },
-                    "type": "string"
-                },
-                "addressee": {
-                    "type": "string",
-                    "title": "Addressee",
-                    "title*": {
-                        "de": "Adressat"
-                    },
-                    "description": "Title line of the address in case different from organization name",
-                    "description*": {
-                        "de": "Titelzeile der Adresse falls abweichend vom Organisationsname"
-                    }
-                }
-            }
-        },
-        "generated": {
-            "$comment": "Autogenerated section - do not edit. Generated from Category:Category Category:OSWffe74f291d354037b318c422591c5023",
-            "allOf": [
-                {
-                    "$ref": "#/$defs/manual"
-                }
-            ],
-            "uuid": "14289618-3b2b-4d8e-b2b5-dd16f744f5ee",
-            "title": "GeneratedPostalAddress",
-            "title*": {
-                "en": "Postal address",
-                "de": "Postalische Adresse"
-            },
-            "description": "This is an autogenerated partial class definition of 'PostalAddress'",
-            "description*": {}
-        }
-    },
     "@context": {
         "address_supplement": {
             "@id": "Property:HasAddressSupplement",
@@ -228,16 +65,166 @@
             "@type": "xsd:string"
         }
     },
-    "allOf": [
-        {
-            "$ref": "#/$defs/generated"
-        }
-    ],
+    "type": "object",
     "title": "PostalAddress",
     "title*": {
         "en": "Postal address",
         "de": "Postalische Adresse"
     },
     "description": "",
+    "eval_template": {
+        "type": "wikitext",
+        "mode": "render",
+        "value": "{{#if: {{{addressee|}}}|{{{addressee|}}}<br>|}}{{{street_name|}}} {{{house_no|}}}<br>{{#if: {{{address_supplement|}}}|{{{address_supplement|}}}<br>|}}{{{postal_code|}}} {{#if: {{{city|}}} |[[{{{city|}}}]]|{{{city_name|}}} }}, {{#if: {{{region|}}}|[[{{{region|}}}]],&nbsp;|}}{{#if: {{{state|}}}|[[{{{state|}}}]],&nbsp;|}}{{#if: {{{country|}}} |[[{{{country|}}}]]|{{{country_name|}}} }}{{#if: {{{post_office_box_no|}}}|<br>{{#switch:{{USERLANGUAGECODE}}|#default=PO Box No|de=Postfach-Nr.}} {{{post_office_box_no|}}}|}}"
+    },
+    "required": [
+        "uuid"
+    ],
+    "defaultProperties": [
+        "uuid",
+        "street_name",
+        "house_no",
+        "postal_code",
+        "city",
+        "city_name",
+        "country",
+        "country_name",
+        "address_supplement",
+        "state",
+        "region",
+        "post_office_box_no"
+    ],
+    "properties": {
+        "uuid": {
+            "type": "string",
+            "format": "uuid",
+            "options": {
+                "hidden": true
+            }
+        },
+        "country": {
+            "title": "Country",
+            "title*": {
+                "en": "Country",
+                "de": "Land"
+            },
+            "type": "string",
+            "format": "autocomplete",
+            "range": "Category:OSW0551abcd6f734047825e3ded4c8a0ffe"
+        },
+        "country_name": {
+            "title": "Country (text)",
+            "title*": {
+                "de": "Land (Text)"
+            },
+            "type": "string"
+        },
+        "state": {
+            "title": "State",
+            "title*": {
+                "en": "State",
+                "de": "Bundesland"
+            },
+            "type": "string",
+            "format": "autocomplete",
+            "range": "Category:OSWab60f9a227954ee0be92344ff6272420"
+        },
+        "region": {
+            "title": "Region",
+            "title*": {
+                "en": "Region",
+                "de": "Region"
+            },
+            "type": "string",
+            "format": "autocomplete",
+            "range": "Category:OSW95efaf34e2c7439e8e7967233910e44b"
+        },
+        "post_office_box_no": {
+            "title": "PO box number",
+            "title*": {
+                "en": "PO box number",
+                "de": "Postfach nummer"
+            },
+            "type": "string"
+        },
+        "postal_code": {
+            "title": "Postal code",
+            "title*": {
+                "en": "Postal code",
+                "de": "Postleitzahl"
+            },
+            "type": "string"
+        },
+        "city": {
+            "title": "City",
+            "title*": {
+                "en": "City",
+                "de": "Stadt"
+            },
+            "type": "string",
+            "format": "autocomplete",
+            "range": "Category:OSW807f1da5b42e42f296b213ab06ca873b"
+        },
+        "city_name": {
+            "title": "City (text)",
+            "title*": {
+                "de": "Stadt (Text)"
+            },
+            "type": "string"
+        },
+        "street_name": {
+            "title": "Street",
+            "title*": {
+                "en": "Street",
+                "de": "Straße"
+            },
+            "type": "string"
+        },
+        "house_no": {
+            "title": "House number",
+            "title*": {
+                "en": "House number",
+                "de": "Hausnummer"
+            },
+            "type": "string"
+        },
+        "address_supplement": {
+            "title": "Address supplement",
+            "title*": {
+                "en": "Address supplement",
+                "de": "Adresszusatz"
+            },
+            "type": "string"
+        },
+        "addressee": {
+            "type": "string",
+            "title": "Addressee",
+            "title*": {
+                "de": "Adressat"
+            },
+            "description": "Title line of the address in case different from organization name",
+            "description*": {
+                "de": "Titelzeile der Adresse falls abweichend vom Organisationsname"
+            }
+        }
+    },
+    "$defs": {
+        "generated": {
+            "$comment": "Autogenerated section - do not edit. Generated from Category:Category Category:OSWffe74f291d354037b318c422591c5023",
+            "uuid": "14289618-3b2b-4d8e-b2b5-dd16f744f5ee",
+            "title": "GeneratedPostalAddress",
+            "title*": {
+                "en": "Postal address",
+                "de": "Postalische Adresse"
+            },
+            "description": "This is an autogenerated partial class definition of 'PostalAddress'",
+            "description*": {}
+        }
+    },
+    "allOf": [
+        {
+            "$ref": "#/$defs/generated"
+        }
+    ],
     "description*": {}
 }

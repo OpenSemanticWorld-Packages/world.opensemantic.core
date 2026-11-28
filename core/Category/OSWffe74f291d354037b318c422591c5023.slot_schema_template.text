@@ -1,6 +1,5 @@
 {{#if hand_authored}}
 {
-    "allOf": [{"$ref": "#/$defs/manual"}],
     "uuid": "{{{uuid}}}",
     "title": "{{{name}}}",
     "title*": {
