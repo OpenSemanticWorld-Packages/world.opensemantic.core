@@ -17,7 +17,7 @@
         {
             "type": "wikitext",
             "mode": "store",
-            "value": "{{{text}}}@{{{lang}}}"
+            "value": "{{{text}}}@{{{lang|en}}}"
         }
     ],
     "type": "object",

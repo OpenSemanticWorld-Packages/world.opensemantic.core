@@ -60,7 +60,7 @@
                     {
                         "type": "wikitext",
                         "mode": "store",
-                        "value": "{{{text}}}@{{{lang}}}"
+                        "value": "{{{text}}}@{{{lang|en}}}"
                     }
                 ],
                 "$ref": "/wiki/JsonSchema:Label?action=raw"
